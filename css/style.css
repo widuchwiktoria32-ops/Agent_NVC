@@ -607,3 +607,99 @@ h1, h2 {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .page-texture { transform: none !important; will-change: auto; }
 }
+
+/* A dedicated vertical collage for phones and narrow tablets. */
+@media (max-width: 768px) {
+  .jackal-scene,
+  .giraffe-scene {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: clamp(72px, 11svh, 104px) 12px 32px;
+    overflow: hidden;
+  }
+
+  .jackal-scene__background,
+  .giraffe-scene__background {
+    display: none;
+  }
+
+  .jackal-scene {
+    background: #e9e4da url('../assets/images/jackalbackground.png') center top / cover no-repeat;
+  }
+
+  .giraffe-scene {
+    background: #e9e4da url('../assets/images/giraffebackground.png') center top / cover no-repeat;
+  }
+
+  .jackal-scene__title,
+  .giraffe-scene__title {
+    position: relative;
+    inset: auto;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 520px);
+    height: auto;
+    margin: 0;
+  }
+
+  .jackal-scene__title img,
+  .giraffe-scene__title img {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    width: min(125%, 660px, 135svh);
+    max-width: none;
+    height: auto;
+  }
+
+  /* The title PNGs have asymmetrical transparent margins; offset only the
+     image canvas so the visible lettering itself stays centered on screen. */
+  .jackal-scene__title img { transform: translateX(12%); }
+  .giraffe-scene__title img { width: min(135%, 700px, 135svh); transform: translateX(15%); }
+
+  .jackal-scene__animal,
+  .giraffe-scene__animal {
+    position: relative;
+    inset: auto;
+    display: block;
+    flex: 0 0 auto;
+    height: auto;
+    max-width: none;
+    object-fit: contain;
+    object-position: center top;
+  }
+
+  .jackal-scene__animal {
+    align-self: flex-start;
+    width: min(130vw, 600px, 120svh);
+    margin: clamp(-68px, -14vw, -40px) 0 0 0;
+  }
+
+  .giraffe-scene__animal {
+    align-self: flex-end;
+    width: min(140vw, 600px, 120svh);
+    margin: clamp(-80px, -18vw, -46px) 0 0 0;
+  }
+
+  .jackal-scene__quotes,
+  .giraffe-scene__quotes {
+    position: relative;
+    inset: auto;
+    display: block;
+    flex: 0 0 auto;
+    align-self: center;
+    width: min(96vw, 600px);
+    max-width: none;
+    height: auto;
+    margin: 16px auto 0;
+    object-fit: contain;
+  }
+}
