@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="graphite" x1="40" y1="20" x2="320" y2="205" gradientUnits="userSpaceOnUse"><stop stop-color="#696969"/><stop offset=".52" stop-color="#484848"/><stop offset="1" stop-color="#333333"/></linearGradient>
+    <pattern id="comic-grain" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M-3 3 3-3M0 12 12 0M9 15 15 9" stroke="#eeeeea" stroke-opacity=".12" stroke-width=".8"/><circle cx="3" cy="4" r=".75" fill="#171717" fill-opacity=".24"/><circle cx="9" cy="9" r=".55" fill="#f2f0ed" fill-opacity=".12"/></pattern>
+    <path id="cloud" d="M56 139C31 137 20 119 31 102 11 83 25 58 52 58 50 34 78 22 103 34 118 12 150 11 168 31 187 9 219 14 232 35 253 17 283 24 293 45 319 34 346 49 337 74 363 83 365 109 344 123 357 145 336 164 313 155 299 177 269 179 250 161 229 181 199 180 181 160 160 178 130 173 119 155 97 169 73 160 69 148 63 158 54 180 42 204 57 171 64 154 70 144 66 141 61 140 56 139Z"/>
+    <clipPath id="cloud-clip"><use href="#cloud"/></clipPath>
+  </defs>
+  <use href="#cloud" fill="#090909" stroke="#050505" stroke-width="15" stroke-linejoin="round"/>
+  <use href="#cloud" fill="#171717" stroke="#d84a42" stroke-width="10" stroke-linejoin="round" transform="translate(0 6)"/>
+  <use href="#cloud" fill="url(#graphite)" stroke="#fffdf8" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M56 139C31 137 20 119 31 102 11 83 25 58 52 58 50 34 78 22 103 34 118 12 150 11 168 31 187 9 219 14 232 35 253 17 283 24 293 45 319 34 346 49 337 74 363 83 365 109 344 123 357 145 336 164 313 155 299 177 269 179 250 161 229 181 199 180 181 160 160 178 130 173 119 155 97 169 73 160 69 148 63 158 54 180 42 204 57 171 64 154 70 144 66 141 61 140 56 139Z" fill="url(#comic-grain)" clip-path="url(#cloud-clip)"/>
+</svg>

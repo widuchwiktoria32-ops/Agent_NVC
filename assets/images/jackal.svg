@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <defs>
+    <linearGradient id="coat" x1="50" y1="70" x2="306" y2="324" gradientUnits="userSpaceOnUse"><stop stop-color="#FF7770"/><stop offset="1" stop-color="#A51D27"/></linearGradient>
+    <linearGradient id="light" x1="158" y1="147" x2="238" y2="316" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE3CE"/><stop offset="1" stop-color="#D68C79"/></linearGradient>
+  </defs>
+  <!-- Stylized jackal profile looking left, toward the page center. -->
+  <path d="M80 119 44 31q-5-12 9-7l104 48 53-7 92 31-34 75q14 46-14 91-25 43-83 64-37 14-78 3 28-23 23-51-7-36-44-57-32-18-50-47l47-24-9-31Z" fill="url(#coat)" stroke="#FF8980" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m94 109-30-56 68 33-38 23Zm151 37 31-48 21 49-37 29" fill="#58151D" stroke="#FF8980" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M111 173q35-25 82-8 26 9 44 34-28 3-46 28-18 25-16 60-22-9-35-31-16-28-12-53l-17-30Z" fill="url(#light)"/>
+  <path d="M92 163q20-18 46-17" stroke="#331117" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="119" cy="163" rx="8" ry="6" fill="#090708"/>
+  <path d="M75 199q19 15 38 14" stroke="#54161C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M78 131q-12 20-6 39" stroke="#FFB0A3" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+  <path d="M149 281q37 28 86 0" stroke="#7F2530" stroke-width="4" stroke-linecap="round"/>
+</svg>

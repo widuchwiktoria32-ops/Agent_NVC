@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <defs>
+    <linearGradient id="skin" x1="75" y1="53" x2="275" y2="322" gradientUnits="userSpaceOnUse"><stop stop-color="#D6F69C"/><stop offset="1" stop-color="#769D3D"/></linearGradient>
+    <linearGradient id="muzzle" x1="81" y1="181" x2="202" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#F3F4C8"/><stop offset="1" stop-color="#C5D991"/></linearGradient>
+  </defs>
+  <!-- Stylized giraffe profile looking right, toward the page center. -->
+  <path d="m273 124 31-75q5-13 16-2l28 30-45 82 1 61q-4 60-53 88-38 21-91 14-37-5-70-34 40-2 56-30 11-20 1-50l-5-48q-4-48 33-75 29-20 72-13l18-52q4-11 13-2l24 24-29 65Z" fill="url(#skin)" stroke="#D9F3A3" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m289 119 30-50 12 12-29 54m-159 52q-39-5-61 23 24 33 67 31 35-2 56-25-20-24-62-29Z" fill="url(#muzzle)" stroke="#D9F3A3" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m91 73 37-41q8-9 13 3l14 46-22 32-42-40Zm123-25 19-40q6-13 14-1l29 47-20 31-42-37Z" fill="#789844" stroke="#D9F3A3" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m103 77 25-29 9 27-16 20-18-18Zm118-24 13-25 18 31-13 19-18-25Z" fill="#526D32"/>
+  <path d="M215 151q-20-17-44-9" stroke="#243018" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="201" cy="157" rx="7" ry="6" fill="#090a07"/>
+  <path d="M285 198q-13 13-30 12" stroke="#40552A" stroke-width="4" stroke-linecap="round"/>
+  <path d="m178 205 14 9-12 15-15-9 13-15Zm42 34 14 8-11 15-16-8 13-15Zm-62 24 13 8-12 15-14-9 13-14Z" fill="#789844"/>
+  <path d="M235 282q-32 19-74 5" stroke="#77923D" stroke-width="4" stroke-linecap="round"/>
+</svg>

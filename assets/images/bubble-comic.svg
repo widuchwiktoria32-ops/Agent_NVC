@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" preserveAspectRatio="none">
+  <defs>
+    <path id="cloud" d="M174 372C145 411 100 465 53 512 76 444 112 395 160 365 130 376 99 366 83 343 35 348 14 309 40 277 8 246 18 201 48 183 27 131 75 84 139 96 162 47 223 30 277 66 318 13 399 15 444 66 491 13 573 18 612 72 674 31 750 46 778 101 844 74 905 105 894 157 959 177 977 229 943 267 966 311 939 355 889 359 873 407 811 428 761 399 716 447 642 443 605 399 555 447 474 442 438 400 384 439 306 422 282 385 236 413 186 402 174 372Z"/>
+    <clipPath id="cloud-clip"><use href="#cloud"/></clipPath>
+    <pattern id="paper-wear" width="157" height="131" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="22" r="1.7" fill="#795b33" opacity=".24"/>
+      <circle cx="67" cy="18" r=".9" fill="#58452d" opacity=".36"/>
+      <circle cx="131" cy="31" r="1.3" fill="#a27b48" opacity=".36"/>
+      <circle cx="35" cy="74" r="1" fill="#493a29" opacity=".3"/>
+      <circle cx="105" cy="87" r="1.8" fill="#7d623a" opacity=".27"/>
+      <circle cx="149" cy="112" r=".8" fill="#403322" opacity=".4"/>
+      <path d="m21 48 11-7m43 52 15-10m39-39 9-5M55 120l7-4m74-77-4 9" fill="none" stroke="#80613a" stroke-width="1.2" opacity=".24"/>
+      <path d="m116 7 9 2m-90 95 5 1m91-25 8-2" fill="none" stroke="#fff2d6" stroke-width="2" opacity=".45"/>
+    </pattern>
+    <pattern id="halftone" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.2" fill="#12100e"/>
+      <circle cx="11" cy="10" r="1.35" fill="#12100e"/>
+    </pattern>
+    <radialGradient id="dots-left" gradientUnits="userSpaceOnUse" cx="500" cy="270" r="520"><stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white" stop-opacity="0"/><stop offset=".72" stop-color="white" stop-opacity=".17"/><stop offset="1" stop-color="white" stop-opacity=".42"/></radialGradient>
+    <radialGradient id="dots-right" gradientUnits="userSpaceOnUse" cx="500" cy="270" r="520"><stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white" stop-opacity="0"/><stop offset=".72" stop-color="white" stop-opacity=".17"/><stop offset="1" stop-color="white" stop-opacity=".42"/></radialGradient>
+    <radialGradient id="quiet-center" cx="50%" cy="48%" r="62%"><stop offset="0" stop-color="#fff5dd" stop-opacity=".82"/><stop offset=".58" stop-color="#fff2d6" stop-opacity=".58"/><stop offset="1" stop-color="#efdcb8" stop-opacity="0"/></radialGradient>
+    <mask id="left-dots" maskUnits="userSpaceOnUse" mask-type="alpha"><rect width="1000" height="540" fill="url(#dots-left)"/></mask>
+    <mask id="right-dots" maskUnits="userSpaceOnUse" mask-type="alpha"><rect width="1000" height="540" fill="url(#dots-right)"/></mask>
+    <filter id="paper-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".035 .055" numOctaves="3" seed="23" result="grain"/>
+      <feColorMatrix in="grain" type="saturate" values="0" result="monochrome"/>
+      <feBlend in="SourceGraphic" in2="monochrome" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <use href="#cloud" fill="#030303" stroke="#030303" stroke-width="18" stroke-linejoin="round" transform="translate(5 8)"/>
+  <use href="#cloud" fill="#efdcb8" stroke="#fffdf8" stroke-width="27" stroke-linejoin="round"/>
+  <use href="#cloud" fill="#efdcb8" stroke="#12110f" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#cloud" fill="url(#paper-wear)" opacity=".78" clip-path="url(#cloud-clip)"/>
+  <rect width="1000" height="540" fill="#765a35" opacity=".17" filter="url(#paper-grain)" clip-path="url(#cloud-clip)"/>
+  <use href="#cloud" fill="url(#quiet-center)" clip-path="url(#cloud-clip)"/>
+  <use href="#cloud" fill="url(#halftone)" mask="url(#left-dots)" clip-path="url(#cloud-clip)"/>
+  <use href="#cloud" fill="url(#halftone)" mask="url(#right-dots)" clip-path="url(#cloud-clip)"/>
+  <use href="#cloud" fill="none" stroke="#12110f" stroke-width="10" stroke-linejoin="round"/>
+</svg>
